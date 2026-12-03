@@ -1,654 +1,405 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+  <meta charset="UTF-8">  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+  <title>Village Feast | Catering Services</title>    <link rel="preconnect" href="https://fonts.googleapis.com">  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">  
+</head>  <body>  <!-- HEADER -->  <header class="site-header">  
+  <nav class="container nav">  
+    <a href="#home" class="logo">Village <span>Feast.</span></a>  <button class="nav-toggle" id="navToggle" aria-label="Open navigation">☰</button>  
+
+<ul class="nav-links" id="navLinks">  
+  <li><a href="#home">Home</a></li>  
+  <li><a href="#menu">Menu</a></li>  
+  <li><a href="#services">Services</a></li>  
+  <li><a href="#about">About</a></li>  
+  <li><a href="#booking">Booking</a></li>  
+</ul>  
+
+<a href="#booking" class="btn nav-cta">Book Now</a>
+
+  </nav>  
+</header>  <main>  <!-- HERO -->  <section class="hero" id="home">  
+  <div class="container hero-inner">  <span class="eyebrow">Welcome to Village Feast</span>  
+
+<h1>  
+  Delicious Food.<br>  
+  <span>Beautiful Moments.</span>  
+</h1>  
+
+<p>  
+  Bringing people together with delicious food,  
+  traditional taste and catering for your special occasions.  
+</p>  
+
+<div class="hero-actions">  
+  <a href="#menu" class="btn">Explore Our Menu</a>  
+  <a href="#booking" class="btn btn-outline">Book Catering</a>  
+</div>
+
+  </div>  
+</section>  <!-- FOOD MENU -->  <section class="section menu-section" id="menu">  
+  <div class="container">  <div class="section-heading">  
+  <small>OUR SPECIALTIES</small>  
+  <h2>Our Menu</h2>  
+  <p>Delicious food for every occasion.</p>  
+</div>  
+
+<div class="menu-grid">  
+
+  <!-- NON VEG -->  
+  <article class="menu-card">  
+
+    <div class="menu-image">  
+      <img  
+        src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=85"  
+        alt="Chicken Biryani"  
+        onerror="this.remove();this.parentElement.classList.add('image-fallback')">  
+
+      <span class="image-fallback-label">🍗 Chicken Special</span>  
+    </div>  
+
+    <div class="menu-info nonveg-label">  
+      <span class="menu-icon">🍗</span>  
+      <h3>Non Veg</h3>  
+      <a href="#booking" aria-label="Choose Non Veg">➜</a>  
+    </div>  
+
+  </article>  
+
+  <!-- VEG -->  
+  <article class="menu-card">  
+
+    <div class="menu-image">  
+      <img  
+        src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85"  
+        alt="Traditional Vegetarian Meals"  
+        onerror="this.remove();this.parentElement.classList.add('image-fallback')">  
+
+      <span class="image-fallback-label">🥗 Veg Meals</span>  
+    </div>  
+
+    <div class="menu-info veg-label">  
+      <span class="menu-icon">🥬</span>  
+      <h3>Veg</h3>  
+      <a href="#booking" aria-label="Choose Veg">➜</a>  
+    </div>  
+
+  </article>  
+
+  <!-- TIFFIN -->  
+  <article class="menu-card">  
+
+    <div class="menu-image">  
+      <img  
+        src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=900&q=85"  
+        alt="South Indian Tiffin"  
+        onerror="this.remove();this.parentElement.classList.add('image-fallback')">  
+
+      <span class="image-fallback-label">🍽️ Tiffin Specials</span>  
+    </div>  
+
+    <div class="menu-info tiffin-label">  
+      <span class="menu-icon">🍽️</span>  
+      <h3>Tiffin</h3>  
+      <a href="#booking" aria-label="Choose Tiffin">➜</a>  
+    </div>  
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Village Feast | Catering Services</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-</head>
-
-<body>
-
-<!-- HEADER -->
-<header class="site-header">
-
-    <nav class="container nav">
-
-        <!-- VILLAGE FEAST CHEF LOGO -->
-        <a href="#home" class="logo">
-            <img
-                src="{{ url_for('static', filename='village-feast-chef.png') }}"
-                alt="Village Feast Chef Logo"
-                style="width: 130px; height: 70px; object-fit: contain;"
-            >
-        </a>
-
-        <button class="nav-toggle" id="navToggle" aria-label="Open navigation">
-            ☰
-        </button>
-
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#menu">Menu</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#booking">Booking</a></li>
-        </ul>
-
-        <a href="#booking" class="btn nav-cta">Book Now</a>
-
-    </nav>
-
-</header>
-
-<main>
-
-<!-- HERO -->
-<section class="hero" id="home">
-
-    <div class="container hero-inner">
-
-        <span class="eyebrow">Welcome to Village Feast</span>
-
-        <h1>
-            Delicious Food.<br>
-            <span>Beautiful Moments.</span>
-        </h1>
-
-        <p>
-            Bringing people together with delicious food,
-            traditional taste and catering for your special occasions.
-        </p>
-
-        <div class="hero-actions">
-
-            <a href="#menu" class="btn">Explore Our Menu</a>
-
-            <a href="#booking" class="btn btn-outline">
-                Book Catering
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- FOOD MENU -->
-<section class="section menu-section" id="menu">
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <small>OUR SPECIALTIES</small>
-
-            <h2>Our Menu</h2>
-
-            <p>Delicious food for every occasion.</p>
-
-        </div>
-
-        <div class="menu-grid">
-
-            <!-- NON VEG -->
-            <article class="menu-card">
-
-                <div class="menu-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=900&q=85"
-                        alt="Chicken Biryani"
-                        onerror="this.remove();this.parentElement.classList.add('image-fallback')"
-                    >
-
-                    <span class="image-fallback-label">
-                        🍗 Chicken Special
-                    </span>
-
-                </div>
-
-                <div class="menu-info nonveg-label">
-
-                    <span class="menu-icon">🍗</span>
-
-                    <h3>Non Veg</h3>
-
-                    <a href="#booking" aria-label="Choose Non Veg">➜</a>
-
-                </div>
-
-            </article>
-
-            <!-- VEG -->
-            <article class="menu-card">
-
-                <div class="menu-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=85"
-                        alt="Traditional Vegetarian Meals"
-                        onerror="this.remove();this.parentElement.classList.add('image-fallback')"
-                    >
-
-                    <span class="image-fallback-label">
-                        🥗 Veg Meals
-                    </span>
-
-                </div>
-
-                <div class="menu-info veg-label">
-
-                    <span class="menu-icon">🥬</span>
-
-                    <h3>Veg</h3>
-
-                    <a href="#booking" aria-label="Choose Veg">➜</a>
-
-                </div>
-
-            </article>
-
-            <!-- TIFFIN -->
-            <article class="menu-card">
-
-                <div class="menu-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=900&q=85"
-                        alt="South Indian Tiffin"
-                        onerror="this.remove();this.parentElement.classList.add('image-fallback')"
-                    >
-
-                    <span class="image-fallback-label">
-                        🍽️ Tiffin Specials
-                    </span>
-
-                </div>
-
-                <div class="menu-info tiffin-label">
-
-                    <span class="menu-icon">🍽️</span>
-
-                    <h3>Tiffin</h3>
-
-                    <a href="#booking" aria-label="Choose Tiffin">➜</a>
-
-                </div>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- SERVICES -->
-<section class="section services-section" id="services">
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <small>WHAT WE OFFER</small>
-
-            <h2>Our Catering Services</h2>
-
-        </div>
-
-        <div class="service-grid">
-
-            <article class="service-card">
-
-                <div class="service-icon">💍</div>
-
-                <h3>Wedding Catering</h3>
-
-                <p>
-                    Food arrangements for your special wedding celebrations.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">🎂</div>
-
-                <h3>Birthday Functions</h3>
-
-                <p>
-                    Celebrate memorable days with delicious food.
-                </p>
-
-            </article>
-
-            <article class="service-card">
-
-                <div class="service-icon">🎉</div>
-
-                <h3>Family Functions</h3>
-
-                <p>
-                    Catering for family gatherings and celebrations.
-                </p>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ABOUT -->
-<section class="section about-section" id="about">
-
-    <div class="container about-grid">
-
-        <div class="about-photo">
-
-            <img
-                src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1000&q=85"
-                alt="Catering Food Arrangement"
-                onerror="this.remove();this.parentElement.classList.add('image-fallback')"
-            >
-
-            <span class="image-fallback-label">
-                🍲 Village Feast
-            </span>
-
-        </div>
-
-        <div class="about-content">
-
-            <small>ABOUT VILLAGE FEAST</small>
-
-            <h2>Good Food Brings Everyone Together</h2>
-
-            <p>
-                Village Feast offers catering options for weddings,
-                family functions and special occasions.
-            </p>
-
-            <p>
-                From traditional vegetarian meals to special
-                biryanis and tiffin, explore our food options.
-            </p>
-
-            <a href="#booking" class="btn">Book Your Event</a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- BOOKING -->
-<section class="section booking-section" id="booking">
-
-    <div class="container">
-
-        <div class="booking-box">
-
-            <div class="section-heading">
-
-                <small>LET'S PLAN YOUR EVENT</small>
-
-                <h2>Book Your Catering</h2>
-
-                <p>
-                    Share your event details and select your preferred food.
-                </p>
-
-            </div>
-
-            <form id="bookingForm">
-
-                <!-- CUSTOMER DETAILS -->
-                <div class="form-grid">
-
-                    <div class="form-group">
-
-                        <label for="customerName">Customer Name *</label>
-
-                        <input
-                            type="text"
-                            id="customerName"
-                            name="customerName"
-                            required
-                            maxlength="120"
-                            placeholder="Enter your name"
-                        >
-
-                    </div>
-
-                    <div class="form-group">
-
-                        <label for="customerPhone">Mobile Number *</label>
-
-                        <input
-                            type="tel"
-                            id="customerPhone"
-                            name="customerPhone"
-                            required
-                            maxlength="30"
-                            placeholder="Enter mobile number"
-                        >
-
-                    </div>
-
-                    <div class="form-group">
-
-                        <label for="eventType">Event Type *</label>
-
-                        <select id="eventType" name="eventType" required>
-
-                            <option value="">Select Event</option>
-                            <option>Wedding</option>
-                            <option>Birthday</option>
-                            <option>Family Function</option>
-                            <option>Engagement</option>
-                            <option>Corporate Event</option>
-                            <option>Other</option>
-
-                        </select>
-
-                    </div>
-
-                    <div class="form-group">
-
-                        <label for="eventDate">Event Date *</label>
-
-                        <input
-                            type="date"
-                            id="eventDate"
-                            name="eventDate"
-                            required
-                        >
-
-                    </div>
-
-                    <div class="form-group">
-
-                        <label for="guests">Number of Guests *</label>
-
-                        <input
-                            type="number"
-                            id="guests"
-                            name="guests"
-                            min="1"
-                            required
-                            placeholder="Enter guest count"
-                        >
-
-                    </div>
-
-                    <div class="form-group">
-
-                        <label for="eventLocation">Event Location *</label>
-
-                        <input
-                            type="text"
-                            id="eventLocation"
-                            name="eventLocation"
-                            required
-                            maxlength="300"
-                            placeholder="Enter event location"
-                        >
-
-                    </div>
-
-                </div>
-
-                <!-- FOOD SELECTION -->
-                <div class="food-selection">
-
-                    <h3>Choose Your Food Menu</h3>
-
-                    <p>Select one or more food items.</p>
-
-                    <!-- NON VEG -->
-                    <div class="food-category">
-
-                        <h4>🍗 Non-Veg Menu</h4>
-
-                        <div class="food-items">
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Chicken Biryani">
-                                <span>Chicken Biryani</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Mutton Biryani">
-                                <span>Mutton Biryani</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Chicken Curry">
-                                <span>Chicken Curry</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Mutton Curry">
-                                <span>Mutton Curry</span>
-                            </label>
-
-                        </div>
-
-                    </div>
-
-                    <!-- VEG -->
-                    <div class="food-category">
-
-                        <h4>🥗 Veg Menu</h4>
-
-                        <div class="food-items">
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Vegetable Rice">
-                                <span>Vegetable Rice</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Rice with Sambar">
-                                <span>Rice with Sambar</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Rasam">
-                                <span>Rasam</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Curd">
-                                <span>Curd</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Brinji Rice">
-                                <span>Brinji Rice</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Traditional Sweets">
-                                <span>Traditional Sweets</span>
-                            </label>
-
-                        </div>
-
-                    </div>
-
-                    <!-- TIFFIN -->
-                    <div class="food-category">
-
-                        <h4>🍽️ Tiffin Menu</h4>
-
-                        <div class="food-items">
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Idli">
-                                <span>Idli</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Vada">
-                                <span>Vada</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Pongal">
-                                <span>Pongal</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Chapathi">
-                                <span>Chapathi</span>
-                            </label>
-
-                            <label class="food-option">
-                                <input type="checkbox" name="menuChoice" value="Poori">
-                                <span>Poori</span>
-                            </label>
-
-                        </div>
-
-                    </div>
-
-                    <!-- SELECTED FOOD -->
-                    <div class="selected-food">
-
-                        <strong>Selected Food Items</strong>
-
-                        <div id="selectedFoodText" aria-live="polite">
-                            No food items selected yet.
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- REQUIREMENTS -->
-                <div class="form-group requirements-group">
-
-                    <label for="requirements">
-                        Additional Requirements
-                    </label>
-
-                    <textarea
-                        id="requirements"
-                        name="requirements"
-                        rows="4"
-                        maxlength="2000"
-                        placeholder="Any additional information..."
-                    ></textarea>
-
-                </div>
-
-                <!-- SUBMIT -->
-                <button
-                    type="submit"
-                    class="btn submit-btn"
-                    id="submitBooking"
-                >
-                    Submit Booking
-                </button>
-
-                <p
-                    class="form-message"
-                    id="formMessage"
-                    role="status"
-                    aria-live="polite"
-                ></p>
-
-            </form>
-
-            <!-- SUCCESS MESSAGE -->
-            <div id="bookingSuccess" class="success-message" hidden>
-
-                <h3>Booking Submitted Successfully!</h3>
-
-                <p>
-                    Thank you for choosing Village Feast.
-                    Your details have been saved.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="site-footer">
-
-    <div class="container footer-grid">
-
-        <div>
-
-            <h3>Village Feast.</h3>
-
-            <p>
-                Delicious food and catering for your memorable occasions.
-            </p>
-
-        </div>
-
-        <div>
-
-            <h4>Quick Links</h4>
-
-            <a href="#home">Home</a>
-            <a href="#menu">Menu</a>
-            <a href="#services">Services</a>
-            <a href="#booking">Booking</a>
-
-        </div>
-
-        <div>
-
-            <h4>Our Menu</h4>
-
-            <span>Non-Veg</span>
-            <span>Veg</span>
-            <span>Tiffin</span>
-
-        </div>
-
-    </div>
-
-    <div class="copyright">
-
-        © 2026 Village Feast. All Rights Reserved.
-
-    </div>
-
-</footer>
-
-<!-- JAVASCRIPT -->
-<script src="{{ url_for('static', filename='script.js') }}"></script>
-
-<!-- BOOKING NOTICE -->
-<div class="booking-notice">
-
-    <p>
-        🔴 IMPORTANT: Once you place your booking, our Village Feast
-        team will contact you shortly to confirm your order.
-        Thank you for choosing Village Feast!
-    </p>
+  </article>  
 
 </div>
 
-</body>
-</html>
+  </div>  
+</section>  <!-- SERVICES -->  <section class="section services-section" id="services">  
+  <div class="container">  <div class="section-heading">  
+  <small>WHAT WE OFFER</small>  
+  <h2>Our Catering Services</h2>  
+</div>  
+
+<div class="service-grid">  
+
+  <article class="service-card">  
+    <div class="service-icon">💍</div>  
+    <h3>Wedding Catering</h3>  
+    <p>Food arrangements for your special wedding celebrations.</p>  
+  </article>  
+
+  <article class="service-card">  
+    <div class="service-icon">🎂</div>  
+    <h3>Birthday Functions</h3>  
+    <p>Celebrate memorable days with delicious food.</p>  
+  </article>  
+
+  <article class="service-card">  
+    <div class="service-icon">🎉</div>  
+    <h3>Family Functions</h3>  
+    <p>Catering for family gatherings and celebrations.</p>  
+  </article>  
+
+</div>
+
+  </div>  
+</section>  <!-- ABOUT -->  <section class="section about-section" id="about">  
+  <div class="container about-grid">  <div class="about-photo">  
+  <img  
+    src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1000&q=85"  
+    alt="Catering Food Arrangement"  
+    onerror="this.remove();this.parentElement.classList.add('image-fallback')">  
+
+  <span class="image-fallback-label">🍲 Village Feast</span>  
+</div>  
+
+<div class="about-content">  
+  <small>ABOUT VILLAGE FEAST</small>  
+
+  <h2>Good Food Brings Everyone Together</h2>  
+
+  <p>  
+    Village Feast offers catering options for weddings,  
+    family functions and special occasions.  
+  </p>  
+
+  <p>  
+    From traditional vegetarian meals to special  
+    biryanis and tiffin, explore our food options.  
+  </p>  
+
+  <a href="#booking" class="btn">Book Your Event</a>  
+</div>
+
+  </div>  
+</section>  <!-- BOOKING -->  <section class="section booking-section" id="booking">  
+  <div class="container">  <div class="booking-box">  
+
+  <div class="section-heading">  
+    <small>LET'S PLAN YOUR EVENT</small>  
+    <h2>Book Your Catering</h2>  
+    <p>Share your event details and select your preferred food.</p>  
+  </div>  
+
+  <form id="bookingForm">  
+
+    <!-- CUSTOMER DETAILS -->  
+    <div class="form-grid">  
+
+      <div class="form-group">  
+        <label for="customerName">Customer Name *</label>  
+        <input type="text" id="customerName" name="customerName"  
+          required maxlength="120" placeholder="Enter your name">  
+      </div>  
+
+      <div class="form-group">  
+        <label for="customerPhone">Mobile Number *</label>  
+        <input type="tel" id="customerPhone" name="customerPhone"  
+          required maxlength="30" placeholder="Enter mobile number">  
+      </div>  
+
+      <div class="form-group">  
+        <label for="eventType">Event Type *</label>  
+        <select id="eventType" name="eventType" required>  
+          <option value="">Select Event</option>  
+          <option>Wedding</option>  
+          <option>Birthday</option>  
+          <option>Family Function</option>  
+          <option>Engagement</option>  
+          <option>Corporate Event</option>  
+          <option>Other</option>  
+        </select>  
+      </div>  
+
+      <div class="form-group">  
+        <label for="eventDate">Event Date *</label>  
+        <input type="date" id="eventDate" name="eventDate" required>  
+      </div>  
+
+      <div class="form-group">  
+        <label for="guests">Number of Guests *</label>  
+        <input type="number" id="guests" name="guests"  
+          min="1" required placeholder="Enter guest count">  
+      </div>  
+
+      <div class="form-group">  
+        <label for="eventLocation">Event Location *</label>  
+        <input type="text" id="eventLocation" name="eventLocation"  
+          required maxlength="300" placeholder="Enter event location">  
+      </div>  
+
+    </div>  
+
+    <!-- FOOD SELECTION -->  
+    <div class="food-selection">  
+
+      <h3>Choose Your Food Menu</h3>  
+      <p>Select one or more food items.</p>  
+
+      <!-- NON VEG -->  
+      <div class="food-category">  
+        <h4>🍗 Non-Veg Menu</h4>  
+
+        <div class="food-items">  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Chicken Biryani">  
+            <span>Chicken Biryani</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Mutton Biryani">  
+            <span>Mutton Biryani</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Chicken Curry">  
+            <span>Chicken Curry</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Mutton Curry">  
+            <span>Mutton Curry</span>  
+          </label>  
+
+        </div>  
+      </div>  
+
+      <!-- VEG -->  
+      <div class="food-category">  
+        <h4>🥗 Veg Menu</h4>  
+
+        <div class="food-items">  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Vegetable Rice">  
+            <span>Vegetable Rice</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Rice with Sambar">  
+            <span>Rice with Sambar</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Rasam">  
+            <span>Rasam</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Curd">  
+            <span>Curd</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Brinji Rice">  
+            <span>Brinji Rice</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Traditional Sweets">  
+            <span>Traditional Sweets</span>  
+          </label>  
+
+        </div>  
+      </div>  
+
+      <!-- TIFFIN -->  
+      <div class="food-category">  
+        <h4>🍽️ Tiffin Menu</h4>  
+
+        <div class="food-items">  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Idli">  
+            <span>Idli</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Vada">  
+            <span>Vada</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Pongal">  
+            <span>Pongal</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Chapathi">  
+            <span>Chapathi</span>  
+          </label>  
+
+          <label class="food-option">  
+            <input type="checkbox" name="menuChoice" value="Poori">  
+            <span>Poori</span>  
+          </label>  
+
+        </div>  
+      </div>  
+
+      <!-- SELECTED FOOD -->  
+      <div class="selected-food">  
+        <strong>Selected Food Items</strong>  
+
+        <div id="selectedFoodText" aria-live="polite">  
+          No food items selected yet.  
+        </div>  
+      </div>  
+
+    </div>  
+
+    <!-- REQUIREMENTS -->  
+    <div class="form-group requirements-group">  
+      <label for="requirements">Additional Requirements</label>  
+
+      <textarea id="requirements" name="requirements"  
+        rows="4" maxlength="2000"  
+        placeholder="Any additional information..."></textarea>  
+    </div>  
+
+    <button type="submit" class="btn submit-btn" id="submitBooking">  
+      Submit Booking  
+    </button>  
+
+    <p class="form-message" id="formMessage"  
+      role="status" aria-live="polite"></p>  
+
+  </form>  
+
+  <div id="bookingSuccess" class="success-message" hidden>  
+    <h3>Booking Submitted Successfully!</h3>  
+    <p>Thank you for choosing Village Feast. Your details have been saved.</p>  
+  </div>  
+
+</div>
+
+  </div>  
+</section>  </main>  <!-- FOOTER -->  <footer class="site-footer">    <div class="container footer-grid">  <div>  
+  <h3>Village Feast.</h3>  
+  <p>Delicious food and catering for your memorable occasions.</p>  
+</div>  
+
+<div>  
+  <h4>Quick Links</h4>  
+  <a href="#home">Home</a>  
+  <a href="#menu">Menu</a>  
+  <a href="#services">Services</a>  
+  <a href="#booking">Booking</a>  
+</div>  
+
+<div>  
+  <h4>Our Menu</h4>  
+  <span>Non-Veg</span>  
+  <span>Veg</span>  
+  <span>Tiffin</span>  
+</div>
+
+  </div>    <div class="copyright">  
+    © 2026 Village Feast. All Rights Reserved.  
+  </div>  </footer>  <!-- JAVASCRIPT -->  <script src="{{ url_for('static', filename='script.js') }}"></script>    <!-- Booking Notice -->  <div class="booking-notice">  
+  <p>  
+    🔴 IMPORTANT: Once you place your booking, our Village Feast  
+    team will contact you shortly to confirm your order.  
+    Thank you for choosing Village Feast!  
+  </p>  
+</div>  </body>  
+</html>  </body>  
+</html>  
+For this html i want to add ui ux design it js possible Village feast project
