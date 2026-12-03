@@ -1,22 +1,28 @@
-/* =========================================
-   VILLAGE FEAST - MINIMAL MODERN DESIGN
-   CSS ONLY - EXISTING HTML COMPATIBLE
-========================================= */
+/* ============================================
+   VILLAGE FEAST
+   SKY BLUE & CREAM - MINIMAL MODERN UI/UX
+   Compatible with existing index.html
+============================================ */
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --primary: #47734c;
-    --primary-dark: #315a37;
-    --primary-light: #edf5ed;
-    --background: #ffffff;
-    --surface: #f7faf7;
-    --text: #242b25;
-    --muted: #747e75;
-    --border: #e5ebe5;
+    --cream: #FFFEF8;
+    --light-blue: #F0F8FC;
+    --sky-blue: #B7DFF3;
+    --blue: #65B5DD;
+    --primary: #4A9CC5;
+    --primary-dark: #28769F;
+    --deep-blue: #345A72;
+    --text: #293D4B;
+    --muted: #778994;
+    --white: #FFFFFF;
+    --border: #E0EBF0;
+    --shadow: 0 8px 28px rgba(52, 90, 114, 0.09);
     --radius: 16px;
-    --shadow: 0 8px 28px rgba(35, 65, 40, 0.07);
 }
+
+/* GLOBAL */
 
 * {
     margin: 0;
@@ -31,7 +37,7 @@ html {
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: var(--background);
+    background: var(--cream);
     color: var(--text);
     line-height: 1.7;
     overflow-x: hidden;
@@ -44,7 +50,6 @@ img {
 
 a {
     text-decoration: none;
-    color: inherit;
 }
 
 button,
@@ -65,23 +70,23 @@ textarea {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(255, 255, 255, 0.96);
+    background: rgba(255, 254, 248, 0.96);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
 }
 
 .nav {
-    min-height: 76px;
+    min-height: 78px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 20px;
 }
 
 .logo {
-    font-size: 25px;
+    font-size: 26px;
     font-weight: 800;
-    color: var(--text);
+    color: var(--deep-blue);
     letter-spacing: -1px;
 }
 
@@ -89,17 +94,26 @@ textarea {
     color: var(--primary);
 }
 
+/* CHEF LOGO */
+
+.logo img {
+    width: 130px;
+    height: 70px;
+    object-fit: contain;
+}
+
 .nav-links {
     display: flex;
+    align-items: center;
     list-style: none;
     gap: 30px;
 }
 
 .nav-links a {
+    color: var(--text);
     font-size: 14px;
     font-weight: 500;
-    color: #555f56;
-    transition: 0.25s;
+    transition: 0.3s ease;
 }
 
 .nav-links a:hover {
@@ -108,11 +122,11 @@ textarea {
 
 .nav-toggle {
     display: none;
-    border: none;
-    background: var(--primary-light);
-    color: var(--primary);
-    padding: 9px 13px;
+    background: var(--light-blue);
+    color: var(--deep-blue);
+    border: 1px solid var(--border);
     border-radius: 9px;
+    padding: 9px 13px;
     font-size: 22px;
     cursor: pointer;
 }
@@ -126,10 +140,10 @@ textarea {
     background: var(--primary);
     color: white;
     padding: 13px 25px;
+    border: 1px solid var(--primary);
     border-radius: 9px;
     font-size: 14px;
     font-weight: 600;
-    border: 1px solid var(--primary);
     transition: 0.3s ease;
     cursor: pointer;
 }
@@ -142,12 +156,13 @@ textarea {
 
 .btn-outline {
     background: transparent;
-    color: var(--primary);
+    color: var(--deep-blue);
+    border-color: var(--sky-blue);
 }
 
 .btn-outline:hover {
-    background: var(--primary-light);
-    color: var(--primary-dark);
+    background: var(--light-blue);
+    color: var(--deep-blue);
 }
 
 .nav-cta {
@@ -157,33 +172,32 @@ textarea {
 /* HERO */
 
 .hero {
-    background: linear-gradient(120deg, #f4f8f3, #ffffff);
+    background: linear-gradient(
+        120deg,
+        #F0F8FC 0%,
+        #FFFEF8 100%
+    );
     padding: 115px 0;
-}
-
-.hero-inner {
-    max-width: 1150px;
 }
 
 .eyebrow {
     display: inline-block;
-    color: var(--primary);
-    background: #e9f2e8;
-    padding: 7px 15px;
+    background: #DCEEF8;
+    color: var(--deep-blue);
+    padding: 7px 16px;
     border-radius: 30px;
     font-size: 12px;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: 1px;
     margin-bottom: 22px;
 }
 
 .hero h1 {
-    max-width: 800px;
     font-size: clamp(40px, 6vw, 68px);
     line-height: 1.2;
     font-weight: 800;
     letter-spacing: -2px;
-    color: #253329;
+    color: var(--deep-blue);
 }
 
 .hero h1 span {
@@ -191,17 +205,17 @@ textarea {
 }
 
 .hero p {
-    max-width: 590px;
+    max-width: 600px;
     margin: 23px 0 30px;
+    font-size: 15px;
     color: var(--muted);
-    font-size: 16px;
     line-height: 1.9;
 }
 
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 13px;
+    gap: 14px;
 }
 
 /* GENERAL SECTIONS */
@@ -217,19 +231,20 @@ textarea {
 
 .section-heading small,
 .about-content small {
-    color: var(--primary);
-    font-weight: 700;
+    display: inline-block;
+    color: var(--primary-dark);
     font-size: 12px;
+    font-weight: 700;
     letter-spacing: 2px;
 }
 
 .section-heading h2,
 .about-content h2 {
+    color: var(--deep-blue);
     font-size: clamp(28px, 4vw, 40px);
     font-weight: 800;
-    line-height: 1.3;
     letter-spacing: -1px;
-    color: var(--text);
+    line-height: 1.3;
     margin: 10px 0;
 }
 
@@ -241,7 +256,7 @@ textarea {
 /* MENU */
 
 .menu-section {
-    background: #fff;
+    background: var(--cream);
 }
 
 .menu-grid {
@@ -251,11 +266,11 @@ textarea {
 }
 
 .menu-card {
-    background: white;
+    background: var(--white);
     border: 1px solid var(--border);
     border-radius: var(--radius);
     overflow: hidden;
-    transition: 0.3s ease;
+    transition: 0.35s ease;
 }
 
 .menu-card:hover {
@@ -264,10 +279,10 @@ textarea {
 }
 
 .menu-image {
-    height: 235px;
+    height: 240px;
     position: relative;
     overflow: hidden;
-    background: var(--surface);
+    background: var(--light-blue);
 }
 
 .menu-image img {
@@ -284,7 +299,7 @@ textarea {
 .image-fallback-label {
     display: none;
     padding: 15px;
-    color: var(--primary);
+    color: var(--deep-blue);
     font-weight: 600;
 }
 
@@ -303,6 +318,7 @@ textarea {
     flex: 1;
     font-size: 19px;
     font-weight: 700;
+    color: var(--deep-blue);
 }
 
 .menu-icon {
@@ -310,13 +326,13 @@ textarea {
 }
 
 .menu-info a {
-    background: var(--primary-light);
-    color: var(--primary);
-    width: 36px;
-    height: 36px;
+    width: 38px;
+    height: 38px;
     display: grid;
     place-items: center;
     border-radius: 50%;
+    background: var(--light-blue);
+    color: var(--primary-dark);
     transition: 0.3s;
 }
 
@@ -328,7 +344,7 @@ textarea {
 /* SERVICES */
 
 .services-section {
-    background: var(--surface);
+    background: var(--light-blue);
 }
 
 .service-grid {
@@ -338,16 +354,17 @@ textarea {
 }
 
 .service-card {
-    background: white;
+    background: var(--white);
     padding: 32px 26px;
     border: 1px solid var(--border);
-    border-radius: var(--radius);
+    border-radius: 15px;
     transition: 0.3s ease;
 }
 
 .service-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
     box-shadow: var(--shadow);
+    border-color: var(--sky-blue);
 }
 
 .service-icon {
@@ -355,7 +372,7 @@ textarea {
     height: 55px;
     display: grid;
     place-items: center;
-    background: var(--primary-light);
+    background: #E5F3FA;
     border-radius: 13px;
     font-size: 25px;
     margin-bottom: 20px;
@@ -364,32 +381,34 @@ textarea {
 .service-card h3 {
     font-size: 19px;
     font-weight: 700;
+    color: var(--deep-blue);
     margin-bottom: 10px;
 }
 
 .service-card p {
     color: var(--muted);
     font-size: 14px;
+    line-height: 1.8;
 }
 
 /* ABOUT */
 
 .about-section {
-    background: white;
+    background: var(--cream);
 }
 
 .about-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    gap: 65px;
+    gap: 60px;
 }
 
 .about-photo {
     min-height: 380px;
-    border-radius: 20px;
+    background: var(--light-blue);
+    border-radius: 18px;
     overflow: hidden;
-    background: var(--surface);
 }
 
 .about-photo img {
@@ -417,14 +436,14 @@ textarea {
 /* BOOKING */
 
 .booking-section {
-    background: #f5f8f4;
+    background: #F0F7F9;
 }
 
 .booking-box {
     max-width: 950px;
     margin: auto;
-    background: white;
     padding: 45px;
+    background: var(--white);
     border: 1px solid var(--border);
     border-radius: 20px;
     box-shadow: var(--shadow);
@@ -433,7 +452,7 @@ textarea {
 .form-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
+    gap: 20px;
 }
 
 .form-group {
@@ -444,9 +463,9 @@ textarea {
 }
 
 .form-group label {
+    color: var(--deep-blue);
     font-size: 13px;
     font-weight: 600;
-    color: #354438;
 }
 
 .form-group input,
@@ -454,20 +473,20 @@ textarea {
 .form-group textarea {
     width: 100%;
     padding: 13px 15px;
-    background: #fbfdfb;
+    background: #FCFDFD;
+    color: var(--text);
     border: 1px solid var(--border);
     border-radius: 9px;
     outline: none;
-    color: var(--text);
     font-size: 14px;
-    transition: 0.25s;
+    transition: 0.25s ease;
 }
 
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
     border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(71, 115, 76, 0.1);
+    box-shadow: 0 0 0 3px rgba(101,181,221,0.17);
     background: white;
 }
 
@@ -478,16 +497,17 @@ textarea {
 /* FOOD SELECTION */
 
 .food-selection {
-    background: #f9fbf9;
+    background: #F8FBFC;
     border: 1px solid var(--border);
-    padding: 25px;
     border-radius: 14px;
+    padding: 25px;
     margin: 15px 0 25px;
 }
 
 .food-selection h3 {
     font-size: 21px;
     font-weight: 700;
+    color: var(--deep-blue);
     margin-bottom: 5px;
 }
 
@@ -502,8 +522,9 @@ textarea {
 }
 
 .food-category h4 {
-    color: var(--primary);
+    color: var(--primary-dark);
     font-size: 16px;
+    font-weight: 700;
     margin-bottom: 14px;
 }
 
@@ -522,13 +543,13 @@ textarea {
     border: 1px solid var(--border);
     border-radius: 8px;
     cursor: pointer;
-    transition: 0.2s;
+    transition: 0.2s ease;
     font-size: 13px;
 }
 
 .food-option:hover {
-    border-color: var(--primary);
-    background: var(--primary-light);
+    border-color: var(--blue);
+    background: var(--light-blue);
 }
 
 .food-option input {
@@ -539,10 +560,11 @@ textarea {
 }
 
 .selected-food {
-    background: var(--primary-light);
+    background: #EAF5FA;
+    border: 1px solid #D5EAF5;
     padding: 17px;
     border-radius: 10px;
-    color: var(--primary-dark);
+    color: var(--deep-blue);
     font-size: 13px;
 }
 
@@ -551,7 +573,7 @@ textarea {
     margin-bottom: 7px;
 }
 
-/* SUBMIT */
+/* SUBMIT BUTTON */
 
 .submit-btn {
     width: 100%;
@@ -565,16 +587,16 @@ textarea {
     font-size: 13px;
 }
 
-/* SUCCESS MESSAGE */
+/* BOOKING SUCCESS */
 
 .success-message {
-    background: #edf7ed;
-    border: 1px solid #c9e3c9;
+    background: #EDF7F9;
+    border: 1px solid #B9DFE9;
     border-radius: 12px;
     padding: 25px;
     margin-top: 25px;
     text-align: center;
-    color: var(--primary-dark);
+    color: var(--deep-blue);
 }
 
 .success-message h3 {
@@ -589,25 +611,23 @@ textarea {
 /* BOOKING NOTICE */
 
 .booking-notice {
-    overflow: hidden;
-    background: #f0f6ed;
-    border-top: 1px solid #dce9d9;
-    border-bottom: 1px solid #dce9d9;
-    padding: 13px 0;
+    background: #EAF5FA;
+    border-top: 1px solid #D6EAF3;
+    border-bottom: 1px solid #D6EAF3;
+    padding: 14px 15px;
 }
 
 .booking-notice p {
-    color: #365c39;
+    color: var(--deep-blue);
     font-size: 13px;
     font-weight: 600;
-    white-space: normal;
     text-align: center;
 }
 
 /* FOOTER */
 
 .site-footer {
-    background: #202b22;
+    background: #345A72;
     color: white;
     padding: 65px 0 0;
 }
@@ -633,7 +653,7 @@ textarea {
 .site-footer a,
 .site-footer span {
     display: block;
-    color: #c2ccc2;
+    color: #E2EDF2;
     font-size: 13px;
     margin-bottom: 10px;
 }
@@ -643,14 +663,14 @@ textarea {
 }
 
 .copyright {
-    border-top: 1px solid #3a473b;
+    border-top: 1px solid rgba(255,255,255,0.2);
     text-align: center;
     padding: 20px;
-    color: #aab5aa;
+    color: #D6E6EE;
     font-size: 12px;
 }
 
-/* RESPONSIVE DESIGN */
+/* RESPONSIVE TABLET */
 
 @media (max-width: 850px) {
 
@@ -671,6 +691,8 @@ textarea {
         padding: 30px;
     }
 }
+
+/* RESPONSIVE MOBILE */
 
 @media (max-width: 650px) {
 
@@ -711,7 +733,7 @@ textarea {
 
     .hero h1 {
         font-size: 42px;
-        letter-spacing: -1.2px;
+        letter-spacing: -1px;
     }
 
     .hero p {
@@ -760,7 +782,7 @@ textarea {
     }
 }
 
-/* REDUCED MOTION ACCESSIBILITY */
+/* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
     *,
